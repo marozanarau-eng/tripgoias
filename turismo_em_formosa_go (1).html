@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TripGoiás – Travel Experiences</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: linear-gradient(135deg, #f4f9f8, #eef3f7);
+      color: #2c3e50;
+      line-height: 1.7;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(160deg, #2bb673, #1fa2ff);
+      color: #ffffff;
+      position: relative;
+    }
+
+    .lang-switch {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+    }
+
+    .lang-switch button {
+      margin-left: 8px;
+      padding: 6px 12px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      font-weight: 600;
+      background: #ffffff;
+      color: #1fa2ff;
+    }
+
+    header h1 {
+      font-size: 4rem;
+      margin-bottom: 15px;
+    }
+
+    header p {
+      font-size: 1.4rem;
+      opacity: 0.95;
+    }
+
+    section {
+      max-width: 1200px;
+      margin: 80px auto;
+      padding: 0 20px;
+    }
+
+    section h2 {
+      font-size: 2.6rem;
+      text-align: center;
+      margin-bottom: 20px;
+      color: #1fa2ff;
+    }
+
+    .subtitle {
+      text-align: center;
+      margin-bottom: 50px;
+      color: #5f6f81;
+    }
+
+    .plans {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 40px;
+    }
+
+    .plan {
+      background: #ffffff;
+      border-radius: 22px;
+      padding: 35px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+      transition: all 0.4s ease;
+    }
+
+    .plan:hover { transform: translateY(-10px); }
+
+    .plan h3 { color: #2bb673; margin-bottom: 10px; }
+    .price { font-size: 2.2rem; font-weight: 700; color: #1fa2ff; margin-bottom: 20px; }
+
+    .plan ul { list-style: none; }
+    .plan ul li { margin-bottom: 10px; }
+
+    .contact { margin-top: 70px; text-align: center; font-size: 1.3rem; }
+    .contact span { display: block; font-size: 1.8rem; color: #1fa2ff; margin-top: 10px; }
+
+    footer { text-align: center; padding: 40px 20px; color: #7f8c8d; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="lang-switch">
+    <button onclick="setLang('pt')">PT</button>
+    <button onclick="setLang('en')">EN</button>
+    <button onclick="setLang('es')">ES</button>
+  </div>
+  <h1 data-pt="TripGoiás" data-en="TripGoiás" data-es="TripGoiás">TripGoiás</h1>
+  <p data-pt="Viagens leves, naturais e inesquecíveis" data-en="Light, natural and unforgettable trips" data-es="Viajes ligeros, naturales e inolvidables"></p>
+</header>
+
+<section>
+  <h2 data-pt="Nossos Planos" data-en="Our Plans" data-es="Nuestros Planes"></h2>
+  <p class="subtitle" data-pt="Escolha a experiência ideal para você" data-en="Choose the ideal experience" data-es="Elige la experiencia ideal"></p>
+
+  <div class="plans">
+      <div class="plan" onclick="window.location.href='plano-basico.html'" style="cursor:pointer;">
+        <h3 data-pt="Plano Básico · 7 Dias" data-en="Basic Plan · 7 Days" data-es="Plan Básico · 7 Días"></h3>
+        <div class="price">US$ 350</div>
+        <ul>
+          <li data-pt="Pontos turísticos principais" data-en="Main tourist attractions" data-es="Principales atracciones turísticas"></li>
+          <li data-pt="Cachoeiras e trilhas leves" data-en="Waterfalls and light trails" data-es="Cascadas y senderos ligeros"></li>
+        </ul>
+      </div>
+
+      <div class="plan" onclick="window.location.href='plano-pro.html'" style="cursor:pointer;">
+        <h3 data-pt="Plano Pro · 2 Semanas" data-en="Pro Plan · 2 Weeks" data-es="Plan Pro · 2 Semanas"></h3>
+        <div class="price">US$ 600</div>
+        <ul>
+          <li data-pt="Roteiro flexível" data-en="Flexible itinerary" data-es="Itinerario flexible"></li>
+          <li data-pt="Contato com a natureza" data-en="Contact with nature" data-es="Contacto con la naturaleza"></li>
+        </ul>
+      </div>
+
+      <div class="plan" onclick="window.location.href='plano-premium.html'" style="cursor:pointer;">
+        <h3 data-pt="Plano Premium · 4 Semanas" data-en="Premium Plan · 4 Weeks" data-es="Plan Premium · 4 Semanas"></h3>
+        <div class="price">US$ 990</div>
+        <ul>
+          <li data-pt="Experiência exclusiva" data-en="Exclusive experience" data-es="Experiencia exclusiva"></li>
+          <li data-pt="Roteiro personalizado" data-en="Personalized itinerary" data-es="Itinerario personalizado"></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="contact">
+    <span data-pt="Entre em contato" data-en="Contact us" data-es="Contáctanos"></span>
+    <span>📞 (61) 99999-7006</span>
+  </div>
+
+  <section>
+    <h2 data-pt="Formosa – Localidade, Belezas Naturais e História" data-en="Formosa – Location, Natural Beauty and History" data-es="Formosa – Ubicación, Bellezas Naturales e Historia"></h2>
+
+    <p data-pt="Formosa está localizada no nordeste do estado de Goiás, a aproximadamente 80 km de Brasília, o que a torna um dos principais destinos turísticos da região Centro-Oeste. Sua localização privilegiada combina fácil acesso com paisagens preservadas do Cerrado brasileiro." 
+       data-en="Formosa is located in the northeast of the state of Goiás, about 80 km from Brasília, making it one of the main tourist destinations in Brazil’s Central-West region. Its privileged location combines easy access with preserved Cerrado landscapes." 
+       data-es="Formosa se encuentra en el noreste del estado de Goiás, a unos 80 km de Brasilia, lo que la convierte en uno de los principales destinos turísticos de la región Centro-Oeste de Brasil. Su ubicación privilegiada combina fácil acceso con paisajes preservados del Cerrado."></p>
+
+    <p data-pt="O município é amplamente reconhecido por suas belezas naturais, com destaque para cachoeiras, grutas, trilhas e rios de águas cristalinas. Entre os atrativos mais famosos estão o Salto do Itiquira, uma das maiores quedas d’água acessíveis do Brasil, além de diversas áreas ideais para ecoturismo, aventura e contato direto com a natureza." 
+       data-en="The municipality is widely recognized for its natural beauty, featuring waterfalls, caves, trails, and crystal-clear rivers. Highlights include the Itiquira Waterfall, one of the largest accessible waterfalls in Brazil, along with several areas ideal for ecotourism and adventure." 
+       data-es="El municipio es ampliamente reconocido por sus bellezas naturales, destacándose cascadas, cuevas, senderos y ríos de aguas cristalinas. Entre sus principales atractivos se encuentra el Salto de Itiquira, una de las mayores cascadas accesibles de Brasil, además de áreas ideales para el ecoturismo y la aventura."></p>
+
+    <p data-pt="A história de Formosa remonta ao século XVIII, quando surgiu como ponto de passagem de bandeirantes e tropeiros. Ao longo dos anos, a cidade desenvolveu uma identidade cultural rica, preservando tradições, arquitetura histórica e manifestações culturais que refletem a formação do povo goiano." 
+       data-en="The history of Formosa dates back to the 18th century, when it emerged as a stopover for explorers and traders. Over time, the city developed a rich cultural identity, preserving traditions, historical architecture, and cultural expressions that reflect the heritage of Goiás." 
+       data-es="La historia de Formosa se remonta al siglo XVIII, cuando surgió como punto de paso de exploradores y comerciantes. Con el tiempo, la ciudad desarrolló una rica identidad cultural, preservando tradiciones, arquitectura histórica y expresiones culturales que reflejan la herencia del pueblo goiano."></p>
+  </section>
+</section>
+
+<footer>
+  <p>© 2026 · TripGoiás</p>
+</footer>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('[data-' + lang + ']').forEach(el => {
+      el.innerText = el.getAttribute('data-' + lang);
+    });
+  }
+
+  setLang('pt');
+</script>
+
+</body>
+</html>
